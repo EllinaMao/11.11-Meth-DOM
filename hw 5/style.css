@@ -1,0 +1,54 @@
+html,
+body {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 15px;
+    min-height: 100vh;
+}
+.placement{
+    width: 50%;
+}
+#controls {
+    padding: 15px;
+    border-radius: 5px;
+}
+
+#controls div {
+    margin-bottom: 10px;
+    display: flex;
+    margin-bottom: 15px;
+}
+
+#controls label {
+    flex-basis: 220px;
+    margin-left: 5px;
+}
+
+#controls input[type="text"] {
+    flex-grow: 1;
+}
+
+#controls button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    width: 100%;
+    font-size: 16px;
+}
+
+#markedList {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 5px;
+    min-height: 300px;
+}
+
+#markedList span {
+    cursor: pointer;
+    padding: 2px 5px;
+    display: inline-block;
+}
+
+#markedList span:hover {
+    background-color: #bbaeae;
+    text-decoration: underline;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>11.11 Meth. DOM</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<form id = "controls" class = "placement">
+    <div>
+        <input type="radio" id = "optionAddEnd" name = "action" value = "addEnd" checked>
+        <label for ="optionAddEnd"> Добавить в конец списка</label>
+        <input type = "text" id = "txtAddEnd">
+    </div>
+    <div>
+        <input type="radio" id = "optionInsert" name = "action" value = "insert">
+        <label for ="optionInsert"> Вставить в начало</label>
+        <input type = "text" id = "txtInsert">
+    </div>    
+    <div>
+        <input type="radio" id = "optionEdit" name = "action" value = "edit">
+        <label for ="optionEdit"> Изменить</label>
+        <input type = "text" id = "txtEdit">
+    </div>  
+    <div>
+        <input type="radio" id = "optionAddChild" name = "action" value = "addChild">
+        <label for ="optionAddChild"> Добавить вложенный елемент</label>
+        <input type = "text" id = "txtAddChild">
+    </div>         
+    <div>
+        <input type="radio" id = "optionDelete" name = "action" value = "delete">
+        <label for ="optionDelete"> Удалить елемент из списка</label>
+    </div>
+<button type="button" id="btnCreate">Добавить новый список</button>
+</form>
+<main id = "markedList" class = "placement">
+<!--to fill from json-->
+</main>
+
+</body>
+
+</html>
